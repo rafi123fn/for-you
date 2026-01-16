@@ -122,8 +122,18 @@ body {
 <div id="opening">
   <div class="open-box">
     <h1>For You 🤍</h1>
-    <p>Tap to play the music first</p><br>
-    <button onclick="start()">Enter</button>
+    <p>Tap play, then enter 🤍</p><br>
+
+<iframe style="border-radius:12px"
+src="https://open.spotify.com/embed/track/0tgVpDi06FyKpA1z0VMD4v"
+width="280" height="80"
+frameborder="0"
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+</iframe>
+
+<br><br>
+<button onclick="start()">Enter</button>
+
   </div>
 </div>
 
@@ -181,7 +191,6 @@ even from a distance.
 function start() {
   document.getElementById("opening").style.display = "none";
   document.getElementById("main").style.display = "block";
-  window.open("https://www.youtube.com/watch?v=2Vv-BfVoq4g", "_blank");
 }
 </script>
 
