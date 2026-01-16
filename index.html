@@ -1,71 +1,189 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>For You 🤍</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>For You 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f7f3ef;
+  overflow-x: hidden;
+}
+
+/* OPENING */
+#opening {
+  position: fixed;
+  inset: 0;
+  background: #f7f3ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.open-box {
+  text-align: center;
+  background: white;
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 30px 60px rgba(0,0,0,.1);
+}
+
+.open-box h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.open-box button {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  background: #d6bfa7;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* MAIN */
+.main {
+  display: none;
+  min-height: 100vh;
+  padding: 80px 20px;
+  position: relative;
+}
+
+/* DECOR */
+.lily {
+  position: absolute;
+  width: 200px;
+  opacity: .35;
+}
+
+.lily.left {
+  top: 50px;
+  left: -40px;
+}
+
+.lily.right {
+  bottom: 50px;
+  right: -40px;
+}
+
+.cake {
+  width: 260px;
+  margin: 40px auto;
+  display: block;
+}
+
+/* CARD */
+.card {
+  background: white;
+  max-width: 480px;
+  margin: auto;
+  padding: 50px 40px;
+  border-radius: 24px;
+  box-shadow: 0 40px 80px rgba(0,0,0,.1);
+  text-align: center;
+}
+
+.card h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.signature {
+  font-size: 13px;
+  opacity: .7;
+  margin-top: 30px;
+}
+</style>
 </head>
+
 <body>
 
-<!-- OPENING SCREEN -->
-<div class="opening" id="opening">
-  <h1>Before you enter…</h1>
-  <p>Please turn the music on 🤍</p>
-
-  <!-- Spotify Embed (Perfect - Ed Sheeran) -->
-  <iframe style="border-radius:12px"
-    src="https://open.spotify.com/embed/track/0tgVpDi06FyKpA1z0VMD4v"
-    width="300" height="80" frameBorder="0"
-    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
-  </iframe>
-
-  <button onclick="enterPage()">Enter</button>
-</div>
-
-<!-- MAIN CONTENT -->
-<div class="content hidden" id="content">
-
-  <img class="flower left" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="white lilies">
-  <img class="flower right" src="https://images.unsplash.com/photo-1526045612212-70caf35c14df" alt="pink lilies">
-
-  <img class="cake" src="https://images.unsplash.com/photo-1542826438-7b9c7d8f9a8a" alt="wedding cake">
-
-
-  <div class="flowers left"></div>
-  <div class="flowers right"></div>
-
-  <div class="card">
-    <h2>Happy Birthday 🤍</h2>
-
-    <p>
-      Today feels softer,<br>
-      maybe because the thought of you exists in it.
-    </p>
-
-    <p>
-      Like white and pink lilies,<br>
-      you carry a quiet beauty —<br>
-      gentle, calm, and impossible not to notice.
-    </p>
-
-    <p>
-      Semoga hari ini membawamu hal-hal yang tulus,<br>
-      seperti caramu hadir tanpa berisik,<br>
-      tapi selalu terasa.
-    </p>
-
-    <p>
-      May this new year of your life<br>
-      treat you kindly,<br>
-      and give you reasons to smile<br>
-      the way you unknowingly give mine.
-    </p>
-
-    <span>— from someone who feels a little more,<br>than they ever say.</span>
+<div id="opening">
+  <div class="open-box">
+    <h1>For You 🤍</h1>
+    <p>Tap to play the music first</p><br>
+    <button onclick="start()">Enter</button>
   </div>
 </div>
 
-<script src="script.js"></script>
+<div class="main" id="main">
+  <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" class="lily left">
+  <img src="https://images.unsplash.com/photo-1524594154908-edd6d7fa2a08" class="lily right">
+
+  <div class="card">
+    <h2>Happy Birthday, 11 April 🤍</h2>
+
+<p>
+For you, Cantiva.
+</p>
+
+<p>
+Some days feel ordinary,<br>
+until someone like you exists in them.
+</p>
+
+<p>
+Like white and pink lilies,<br>
+you never ask to be noticed —<br>
+yet your presence stays,<br>
+soft, calm, and quietly beautiful.
+</p>
+
+<img src="https://images.unsplash.com/photo-1542826438-20c7a9c3b41a" class="cake">
+
+<p>
+Di hari lahirmu ini,<br>
+aku harap dunia memperlakukanmu dengan lembut,<br>
+seperti caramu hadir dalam hidup orang lain —<br>
+tanpa banyak suara,<br>
+tapi selalu terasa.
+</p>
+
+<p>
+May this new year of your life<br>
+bring you peace in small moments,<br>
+strength in silent battles,<br>
+and happiness that doesn’t need to be loud<br>
+to be real.
+</p>
+
+<div class="signature">
+— for Cantiva,<br>
+the one I care for,<br>
+even from a distance.
+</div>
+
+  </div>
+</div>
+
+<script>
+function start() {
+  document.getElementById("opening").style.display = "none";
+  document.getElementById("main").style.display = "block";
+  window.open("https://www.youtube.com/watch?v=2Vv-BfVoq4g", "_blank");
+}
+</script>
+
 </body>
 </html>
