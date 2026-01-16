@@ -82,3 +82,28 @@ body {
   right: 0;
   bottom: 50px;
 }
+
+/* FLOWERS & CAKE (ADDITIONAL) */
+.flower {
+  position: absolute;
+  width: 180px;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.flower.left {
+  left: 30px;
+  top: 80px;
+}
+
+.flower.right {
+  right: 30px;
+  bottom: 80px;
+}
+
+.cake {
+  position: absolute;
+  bottom: 30px;
+  width: 220px;
+  opacity: 0.95;
+}
